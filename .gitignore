@@ -1,0 +1,13 @@
+# 虚拟环境
+.venv/
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# Mac 系统文件
+.DS_Store
+
+# 数据文件（可选，看你想不想把测试数据传上去）
+# data/*.json
+# data/*.csv
